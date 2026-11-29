@@ -1,0 +1,10 @@
+{
+	"name": "Datalake",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://storageazureprojectsham.dfs.core.windows.net/"
+		}
+	}
+}
