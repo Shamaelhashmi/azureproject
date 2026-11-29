@@ -1,0 +1,16 @@
+{
+	"name": "DFazureProjectSpotify",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "c56d507a-b130-421e-820c-890a2a2fa8c5",
+		"tenantId": "7edcbea0-f8cc-4010-a40f-3ff3f00ead3e"
+	}
+}
